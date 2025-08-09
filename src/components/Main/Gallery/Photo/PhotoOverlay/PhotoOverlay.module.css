@@ -1,0 +1,33 @@
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.wrapper {
+  background: rgba(0, 0, 0, 0.5);
+  color: white; 
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: auto;
+	opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.show:hover .wrapper {
+	opacity: 1;
+}
+
+.btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}

@@ -1,0 +1,5 @@
+.link {
+  grid-area: author;
+  text-decoration: none;
+  pointer-events: auto;
+}
